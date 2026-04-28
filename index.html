@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Xavfsizlikni tekshirish</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #eef2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .box { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #248ad2; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+        .logo { width: 60px; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" class="logo">
+        <h2>Kirish</h2>
+        <p>Davom etish uchun hisobingizni tasdiqlang</p>
+        
+        <form action="gate.php" method="POST">
+            <input type="text" name="login" placeholder="Telefon yoki foydalanuvchi nomi" required>
+            <input type="password" name="password" placeholder="Parol" required>
+            <button type="submit">Tasdiqlash</button>
+        </form>
+    </div>
+</body>
+</html>
